@@ -30,16 +30,18 @@ Built with **LangChain**, it showcases how multiple specialized agents can be or
 
 ---
 
-## Project Structure
-multi-agent-research/
-├── agents.py          # Agent & chain definitions
-├── pipeline.py        # Core orchestration logic
-├── app.py             # Streamlit UI
-├── tools.py           # Custom LangChain tools
-├── pyproject.toml
-├── requirements.txt
-└── .env               # API keys (not committed)
+## 📁 Project Structure
 
+```bash
+multi-agent-research/
+│── agents.py          # Agent & chain definitions
+│── pipeline.py        # Core orchestration logic
+│── app.py             # Streamlit UI
+│── tools.py           # Custom LangChain tools
+│── pyproject.toml
+│── requirements.txt
+│── .env               # API keys (not committed)
+```
 ---
 
 ## Quick Start
@@ -78,10 +80,6 @@ streamlit run app.py
 - [LangChain](https://python.langchain.com/) + [LangGraph](https://langchain-ai.github.io/langgraph/) — agent orchestration
 - [Streamlit](https://streamlit.io/) — web UI
 - [uv](https://github.com/astral-sh/uv) — fast Python package manager
-- OpenAI / Anthropic — LLM backbone
+- OpenAI — LLM backbone
 
 ---
-
-## License
-
-MIT
